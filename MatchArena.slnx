@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MatchArena.Tests/MatchArena.Tests.csproj" />
+  <Project Path="MatchArena/MatchArena.csproj" />
+</Solution>
